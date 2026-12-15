@@ -6,7 +6,7 @@ project for each chapter, plus the saved stages along the way, so you can open a
 compare it against your own, or pick up from the stage where you got stuck.
 
 Volume 3 is being published one chapter at a time, and this repository grows with it. It now covers
-Chapters 1 to 4.
+Chapters 1 to 5.
 
 Book page and table of contents: <https://techexplorations.com/kicad/book/>
 
@@ -18,6 +18,7 @@ Book page and table of contents: <https://techexplorations.com/kicad/book/>
 | [`ch02-blinker-git/`](ch02-blinker-git/stages/) | Volume 1's 555 LED blinker, for practising commits, branches and a merge, in five stages | 2, Version Control with Git |
 | [`datalogger/`](datalogger/) | The MCU datalogger, with a USB-C connector and two sensors on an island that breaks off. Its schematic, in seven stages | 3, Project: MCU Datalogger, Schematic |
 | [`ch04-simulation/`](ch04-simulation/) | Three circuits to simulate, and the blinker that the first one starts from | 4, Simulation: Checking a Circuit Before Copper |
+| [`ch05-four-layer-template/`](ch05-four-layer-template/) | A KiCad project template for a four-layer board, with NextPCB's stackup and a Board Setup to start from | 5, Going Multi-Layer |
 
 The datalogger folder also holds [`HOW_IT_WORKS.md`](datalogger/HOW_IT_WORKS.md), which explains the
 board block by block.
@@ -30,6 +31,9 @@ board block by block.
 3. Copy the folder you want to the place where you keep your own projects.
 4. In KiCad's project manager choose **File, Open Project**, and open the `.kicad_pro` file in your
    copy.
+
+The Chapter 5 folder is different: it holds a project template, which you install once and then
+choose when you start a new project. Its [README](ch05-four-layer-template/README.md) gives the steps.
 
 For Chapter 2, the third step matters: the chapter turns the project into a Git repository of its
 own, and that shouldn't happen inside a clone of this one.
