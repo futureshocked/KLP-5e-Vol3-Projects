@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>4-Layer Starter (NextPCB)</title>
+  </head>
+  <body>
+    <h1>4-Layer Starter (NextPCB)</h1>
+
+    <p>
+      A blank four-layer board with a Board Setup for NextPCB's standard process, so a new
+      project starts with its stackup and limits in place. From <i>KiCad Like a Pro, 5th
+      Edition</i>, Volume 3, Chapter 5.
+    </p>
+
+    <h2>What this template holds</h2>
+    <ul>
+      <li><b>Stackup:</b> NextPCB's four-layer 1.6 mm stackup with 1080 prepreg: F.Cu
+          signal, In1.Cu ground plane, In2.Cu power plane, B.Cu signal; 1 oz finished outer
+          copper, 0.5 oz inner copper.</li>
+      <li><b>Net classes:</b> Default, and POWER for GND, +3V3, +5V and VBUS.</li>
+      <li><b>Predefined sizes:</b> track widths 0.114, 0.15, 0.2 and 0.3 mm; vias
+          0.3/0.15 mm and 0.4/0.2 mm.</li>
+      <li><b>Constraints:</b> minimum track 0.11 mm, clearance 0.1 mm, via 0.3 mm, hole
+          0.15 mm, annular ring 0.1 mm, copper to edge 0.5 mm.</li>
+      <li><b>Custom rules:</b> one general rule, the clearance between pads of the same
+          footprint.</li>
+    </ul>
+
+    <h2>First steps</h2>
+    <ol>
+      <li>Fill in the title block.</li>
+      <li>Draw your schematic, then run <i>Update PCB from Schematic</i>.</li>
+      <li>Draw the board outline on <code>Edge.Cuts</code>.</li>
+      <li>Check the stackup and the constraints against your fabricator's current
+          capabilities before you order.</li>
+    </ol>
+  </body>
+</html>
