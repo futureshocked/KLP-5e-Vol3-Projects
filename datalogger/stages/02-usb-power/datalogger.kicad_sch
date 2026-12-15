@@ -1,0 +1,1283 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b6f16623-a1eb-4ad5-a768-340c7331cd63")
+	(paper "A4")
+	(title_block
+		(title "MCU Datalogger (after Antmicro Environment Sensor)")
+		(rev "A")
+		(company "Tech Explorations")
+		(comment 1 "Derived from antmicro/environment-sensor @ c8761240, Apache-2.0; modified")
+		(comment 2 "${VCSSHORTHASH}")
+	)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Based on the Antmicro Environment Sensor, github.com/antmicro/environment-sensor, commit c8761240.\nCopyright (c) 2022-2025 Antmicro. Licensed under the Apache License 2.0 (see LICENSE).\nModified by Tech Explorations: redrawn as a hierarchy with KiCad standard-library parts."
+		(exclude_from_sim no)
+		(at 16.256 191.262 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1bee3389-7f7a-451b-8a01-2baf94a3e882")
+	)
+	(junction
+		(at 160.02 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dbd736f7-847d-4362-a1d0-b964833c1516")
+	)
+	(junction
+		(at 157.48 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e77a2798-45e3-421c-8fbf-34002a75e9b2")
+	)
+	(no_connect
+		(at 39.37 171.45)
+		(uuid "58efebc2-ed31-4aae-9367-e9d4e4bf767c")
+	)
+	(no_connect
+		(at 39.37 158.75)
+		(uuid "c0206185-a832-440f-9e79-84f514440539")
+	)
+	(no_connect
+		(at 39.37 147.32)
+		(uuid "fde9fbf9-02d0-4e17-ac68-bc2269604cf9")
+	)
+	(wire
+		(pts
+			(xy 153.67 39.37) (xy 162.56 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "038bc3b2-5259-4e3a-98ca-5acdd83793e1")
+	)
+	(wire
+		(pts
+			(xy 157.48 48.26) (xy 162.56 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d0fa2c5-7c40-49c3-bb46-af2ee7b61362")
+	)
+	(wire
+		(pts
+			(xy 113.03 68.58) (xy 120.65 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dd019a0-8d8a-46bb-88fc-ab7ee545a5bb")
+	)
+	(wire
+		(pts
+			(xy 157.48 88.9) (xy 157.48 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f00cef5-03ed-4a4b-a1d1-75c0534564fe")
+	)
+	(wire
+		(pts
+			(xy 113.03 45.72) (xy 120.65 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33c7bdef-9095-421c-a1b9-e02ae04b7949")
+	)
+	(wire
+		(pts
+			(xy 157.48 69.85) (xy 157.48 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3458d7fe-45d4-42b5-99cc-1ab05745e74e")
+	)
+	(wire
+		(pts
+			(xy 113.03 64.77) (xy 120.65 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d351a86-8785-4e98-9550-741b2ebf976f")
+	)
+	(wire
+		(pts
+			(xy 113.03 53.34) (xy 120.65 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "518dc7f9-abe1-46e7-a939-1d89715456c0")
+	)
+	(wire
+		(pts
+			(xy 160.02 72.39) (xy 162.56 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52393e39-648f-4be0-94f8-d58f92d8196c")
+	)
+	(wire
+		(pts
+			(xy 162.56 92.71) (xy 160.02 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52cb2d3f-b035-47fe-8412-3357e28f6263")
+	)
+	(wire
+		(pts
+			(xy 162.56 52.07) (xy 160.02 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54e33cc8-2af0-42d6-b762-18cdd888a592")
+	)
+	(wire
+		(pts
+			(xy 113.03 49.53) (xy 120.65 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85ea080b-9136-411e-8fa7-449eff5b27cb")
+	)
+	(wire
+		(pts
+			(xy 113.03 38.1) (xy 120.65 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "897e8165-d0f2-475b-bb87-76ee72d6cf6b")
+	)
+	(wire
+		(pts
+			(xy 160.02 52.07) (xy 160.02 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92d8af6e-a13b-4339-ae79-a9cb2a44d73c")
+	)
+	(wire
+		(pts
+			(xy 113.03 60.96) (xy 120.65 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a22764ed-18d2-432e-a827-242a9fa1094e")
+	)
+	(wire
+		(pts
+			(xy 71.12 44.45) (xy 80.01 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac03c91a-4d05-4743-9124-800982c3edef")
+	)
+	(wire
+		(pts
+			(xy 71.12 49.53) (xy 80.01 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b686f465-ed23-40bf-b7d4-8ec436d66651")
+	)
+	(wire
+		(pts
+			(xy 153.67 69.85) (xy 157.48 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c468c2b1-5f52-4605-a110-64fe0cd1ff57")
+	)
+	(wire
+		(pts
+			(xy 153.67 43.18) (xy 162.56 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c500a915-53e5-4152-8796-ece428503bdd")
+	)
+	(wire
+		(pts
+			(xy 153.67 72.39) (xy 160.02 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc32ac48-51ca-4ad1-bd3e-22ab1483b454")
+	)
+	(wire
+		(pts
+			(xy 113.03 41.91) (xy 120.65 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3e625b3-3604-460d-8e07-de529ae0f096")
+	)
+	(wire
+		(pts
+			(xy 157.48 69.85) (xy 162.56 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5397bff-d292-4376-8f06-6757fce76b69")
+	)
+	(wire
+		(pts
+			(xy 113.03 57.15) (xy 120.65 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3b6fa3a-8010-4e12-bf88-62ed9a9153cc")
+	)
+	(wire
+		(pts
+			(xy 162.56 88.9) (xy 157.48 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e96f644d-483d-4848-beb0-1c45114144ef")
+	)
+	(wire
+		(pts
+			(xy 160.02 92.71) (xy 160.02 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecee5dd4-0428-4116-b35c-526ca43c5f5c")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 39.37 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "087b7941-45e2-4954-930d-827ca5945596")
+		(property "Reference" "MP3"
+			(at 41.91 166.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 41.91 168.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 39.37 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72c48d1f-9661-4adc-9f17-1db19b876e44")
+		)
+		(instances
+			(project "datalogger"
+				(path "/b6f16623-a1eb-4ad5-a768-340c7331cd63"
+					(reference "MP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 39.37 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7477dc81-46a8-4e46-9ab7-73cfe7cbad91")
+		(property "Reference" "MP1"
+			(at 41.91 142.2399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 41.91 144.7799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 39.37 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "04cb1f85-6a19-4b5c-a34f-13eab703ac9b")
+		)
+		(instances
+			(project "datalogger"
+				(path "/b6f16623-a1eb-4ad5-a768-340c7331cd63"
+					(reference "MP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 39.37 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b68aa30e-c069-4ddb-8bc1-7c55f793906b")
+		(property "Reference" "MP2"
+			(at 41.91 153.6699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 41.91 156.2099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 39.37 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 39.37 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 39.37 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f03676ec-a3d0-4996-925b-520a0bbc12f8")
+		)
+		(instances
+			(project "datalogger"
+				(path "/b6f16623-a1eb-4ad5-a768-340c7331cd63"
+					(reference "MP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 80.01 34.29)
+		(size 33.02 38.608)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3b7af811-27cc-4b37-9ceb-185a6a856a1a")
+		(property "Sheetname" "usb_uart"
+			(at 80.01 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_uart.kicad_sch"
+			(at 80.01 73.4826 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FTDI_USER_PB" output
+			(at 113.03 68.58 0)
+			(uuid "f1f4fd3a-cc51-4856-b534-a16bb245f6c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "JTDI" output
+			(at 113.03 53.34 0)
+			(uuid "870b539d-569a-4827-97d8-f6e99777de47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "JTDO" input
+			(at 113.03 57.15 0)
+			(uuid "3871ebd6-cc39-45bc-9976-b8c71f39efaa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "JTRST" output
+			(at 113.03 60.96 0)
+			(uuid "04f807a5-8c8d-49f1-b090-7ca7735fa005")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LPUART_1_STM_RX" output
+			(at 113.03 41.91 0)
+			(uuid "3d9fd48b-f540-4708-a041-8bc22a4b0c9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LPUART_1_STM_TX" input
+			(at 113.03 38.1 0)
+			(uuid "bb080441-9c18-44d6-898d-f111121dcd77")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NRST" bidirectional
+			(at 113.03 64.77 0)
+			(uuid "0bd789f0-681c-42f4-a670-fef5d8bb2d5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWCLK-JTCK" output
+			(at 113.03 49.53 0)
+			(uuid "0e6cef7d-5cdb-47da-a947-6ed446d55546")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWDIO-JTMS" bidirectional
+			(at 113.03 45.72 0)
+			(uuid "65555228-6bbb-4f7d-9778-08f2cd287f97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_D_N" bidirectional
+			(at 80.01 44.45 180)
+			(uuid "7d13b9e4-12a0-47eb-bb66-2e311527c628")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_D_P" bidirectional
+			(at 80.01 49.53 180)
+			(uuid "d5c68df6-fd50-41fe-8c67-00ca9c486ee7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "datalogger"
+				(path "/b6f16623-a1eb-4ad5-a768-340c7331cd63"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 162.56 34.29)
+		(size 35.814 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "81fdf002-c81d-4db7-b9fa-4502ab2be216")
+		(property "Sheetname" "storage_backup"
+			(at 162.56 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "storage_backup.kicad_sch"
+			(at 162.56 55.1946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FRAM_WP" input
+			(at 162.56 39.37 180)
+			(uuid "4a10c8ea-1f2d-4274-a76b-e4138cc62ae6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_1_SCL" bidirectional
+			(at 162.56 52.07 180)
+			(uuid "577defde-d5fc-446d-a981-f88769fa509f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_1_SDA" bidirectional
+			(at 162.56 48.26 180)
+			(uuid "9481faeb-e6ac-47ad-9a48-967c56250704")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT" passive
+			(at 162.56 43.18 180)
+			(uuid "ef9ed0bc-9ada-4e76-a347-3e799c3d3c0d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "datalogger"
+				(path "/b6f16623-a1eb-4ad5-a768-340c7331cd63"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120.65 34.29)
+		(size 33.02 75.184)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9818c575-2fb3-4c59-9bd6-0b9effbb77e3")
+		(property "Sheetname" "mcu"
+			(at 120.65 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 120.65 110.0586 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FRAM_WP" output
+			(at 153.67 39.37 0)
+			(uuid "fce7baf6-5076-4945-85ca-5b64d5632a19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FTDI_USER_PB" input
+			(at 120.65 68.58 180)
+			(uuid "d6761415-b311-40f3-8215-4f4f93607344")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_1_SCL" bidirectional
+			(at 153.67 72.39 0)
+			(uuid "e854c58b-9494-4751-a7f6-83efcec5c5be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C_1_SDA" bidirectional
+			(at 153.67 69.85 0)
+			(uuid "dda83e67-76e3-4197-995f-d6f7155b8fb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "JTDI" input
+			(at 120.65 53.34 180)
+			(uuid "68bd8932-6ab9-4f99-bdd6-dd2e441003f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JTDO" output
+			(at 120.65 57.15 180)
+			(uuid "35bcdd8d-63a8-48d9-bd73-eb5242c60122")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "JTRST" input
+			(at 120.65 60.96 180)
+			(uuid "70308cf7-3820-4447-957c-b4c8bd4cc70b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LPUART_1_STM_RX" input
+			(at 120.65 41.91 180)
+			(uuid "8abd9d38-b4c3-45cd-ad47-775bb0f88405")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LPUART_1_STM_TX" output
+			(at 120.65 38.1 180)
+			(uuid "3f88ea95-8bd8-4266-8a0a-c10fa0fd83a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "NRST" bidirectional
+			(at 120.65 64.77 180)
+			(uuid "5778db3d-a555-4999-8864-c5bb0ad4192d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWCLK-JTCK" input
+			(at 120.65 49.53 180)
+			(uuid "e8537a2a-56bb-4430-89ee-8a2a93d9305e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWDIO-JTMS" bidirectional
+			(at 120.65 45.72 180)
+			(uuid "d2807a12-1251-46df-89eb-ca300bcf87f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT" passive
+			(at 153.67 43.18 0)
+			(uuid "442d9a41-9036-4bb2-9e70-026e991cd6ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "datalogger"
+				(path "/b6f16623-a1eb-4ad5-a768-340c7331cd63"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 40.132 39.878)
+		(size 30.988 14.478)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9fa38b6a-f726-4894-b883-5040717bed72")
+		(property "Sheetname" "usb_power"
+			(at 40.132 39.1664 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_power.kicad_sch"
+			(at 40.132 54.9406 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_D_N" bidirectional
+			(at 71.12 44.45 0)
+			(uuid "ece980bb-8250-4d08-985c-0b62c9cec645")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_D_P" bidirectional
+			(at 71.12 49.53 0)
+			(uuid "ae225f41-8d1e-439d-9284-c06c5582abe0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "datalogger"
+				(path "/b6f16623-a1eb-4ad5-a768-340c7331cd63"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 162.56 85.852)
+		(size 35.814 10.414)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d7aebc03-0821-47fa-b6d1-104a8c08b90f")
+		(property "Sheetname" "sensor_island"
+			(at 162.56 85.1404 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sensor_island.kicad_sch"
+			(at 162.56 96.8506 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C_1_SCL" bidirectional
+			(at 162.56 92.71 180)
+			(uuid "76ea6661-cfef-4530-aed9-94f1671b4a2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_1_SDA" bidirectional
+			(at 162.56 88.9 180)
+			(uuid "9448d3b3-323e-4243-9da7-78d5d08abc21")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "datalogger"
+				(path "/b6f16623-a1eb-4ad5-a768-340c7331cd63"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 162.56 65.532)
+		(size 35.814 9.906)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f4ad1e27-92f1-4c41-b39d-805e08fd5316")
+		(property "Sheetname" "i2c_expansion"
+			(at 162.56 64.8204 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "i2c_expansion.kicad_sch"
+			(at 162.56 76.0226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C_1_SCL" bidirectional
+			(at 162.56 72.39 180)
+			(uuid "395aaeef-72fc-44db-a770-7aed54ebfa84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C_1_SDA" bidirectional
+			(at 162.56 69.85 180)
+			(uuid "1d059172-8221-4359-b3a0-b1ef29d9c084")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "datalogger"
+				(path "/b6f16623-a1eb-4ad5-a768-340c7331cd63"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

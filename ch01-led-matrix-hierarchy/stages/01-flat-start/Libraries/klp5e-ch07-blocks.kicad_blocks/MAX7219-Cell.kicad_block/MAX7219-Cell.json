@@ -1,0 +1,5 @@
+{
+"description": "One 8x8 matrix cell: MAX7219CWG+, RSET, decoupling, TA08-81GWA. CLK and LOAD are labelled because they are genuinely shared; DIN and DOUT are bare pins so the four copies do not merge into one net.",
+"keywords": "MAX7219 LED matrix cell",
+"fields": {}
+}

@@ -1,0 +1,129 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d0f37d05-dc74-4ad8-9bff-7ecaf28703c4")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "FTDI_USER_PB"
+		(shape output)
+		(at 104.14 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0d1e0026-08d7-486d-97dd-2ce5131895ec")
+	)
+	(hierarchical_label "LPUART_1_STM_RX"
+		(shape output)
+		(at 104.14 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3368f20b-82aa-4dba-855c-8e98cb2f0f36")
+	)
+	(hierarchical_label "USB_D_N"
+		(shape bidirectional)
+		(at 78.74 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3c779cbd-52e1-4c18-a26b-04a7b392eb39")
+	)
+	(hierarchical_label "JTDO"
+		(shape input)
+		(at 130.81 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f77f485-9bb8-4a75-8668-611cb7249ea0")
+	)
+	(hierarchical_label "SWCLK-JTCK"
+		(shape output)
+		(at 104.14 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "71942c64-e477-4361-ae7d-ee542ec12793")
+	)
+	(hierarchical_label "NRST"
+		(shape bidirectional)
+		(at 78.74 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9151e58a-9027-4e64-88b5-26986cb2cab3")
+	)
+	(hierarchical_label "JTDI"
+		(shape output)
+		(at 104.14 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9c9926cb-b867-41cf-8b35-3bc8173a7789")
+	)
+	(hierarchical_label "JTRST"
+		(shape output)
+		(at 104.14 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e5a97c14-6ae5-491b-b7bf-68dc63d448bf")
+	)
+	(hierarchical_label "SWDIO-JTMS"
+		(shape bidirectional)
+		(at 78.74 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ec64f19b-8b98-423a-9d70-8e46121371b8")
+	)
+	(hierarchical_label "USB_D_P"
+		(shape bidirectional)
+		(at 78.74 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f55df7e6-c99d-40bc-bb35-d2d2146f2b4a")
+	)
+	(hierarchical_label "LPUART_1_STM_TX"
+		(shape input)
+		(at 130.81 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5a2c85e-e76e-4f95-905a-c76efed3f258")
+	)
+)

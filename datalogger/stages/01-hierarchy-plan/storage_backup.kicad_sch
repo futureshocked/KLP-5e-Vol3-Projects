@@ -1,0 +1,52 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "96844b30-ae46-46eb-9dd0-6ab0d03f5489")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "I2C_1_SDA"
+		(shape bidirectional)
+		(at 64.77 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "07b85ae1-097f-48a3-a6e8-ce59e70beba6")
+	)
+	(hierarchical_label "FRAM_WP"
+		(shape input)
+		(at 82.55 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9ad6781f-bd47-4ee8-b257-6ba83c4988b5")
+	)
+	(hierarchical_label "I2C_1_SCL"
+		(shape bidirectional)
+		(at 64.77 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ab11cb5d-4ff9-45e3-b790-103ed86b60a8")
+	)
+	(hierarchical_label "VBAT"
+		(shape passive)
+		(at 96.52 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e11ccf96-6b3e-4304-87bb-85552172a2c9")
+	)
+)

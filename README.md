@@ -1,0 +1,94 @@
+# KiCad Like a Pro, 5th Edition: Volume 3 project files
+
+These are the KiCad projects from **Volume 3** of *KiCad Like a Pro, 5th Edition* by Peter Dalmaris,
+published by [Tech Explorations](https://techexplorations.com). This repository holds the finished
+project for each chapter, plus the saved stages along the way, so you can open a working design,
+compare it against your own, or pick up from the stage where you got stuck.
+
+Volume 3 is being published one chapter at a time, and this repository grows with it. It now covers
+Chapters 1 to 4.
+
+Book page and table of contents: <https://techexplorations.com/kicad/book/>
+
+## Projects
+
+| Folder | What it is | Book chapter |
+|---|---|---|
+| [`ch01-led-matrix-hierarchy/`](ch01-led-matrix-hierarchy/stages/) | Volume 2's 4×8×8 LED matrix board, changed from a flat schematic to one sheet used four times, in six stages | 1, Hierarchical and Multi-Sheet Schematics |
+| [`ch02-blinker-git/`](ch02-blinker-git/stages/) | Volume 1's 555 LED blinker, for practising commits, branches and a merge, in five stages | 2, Version Control with Git |
+| [`datalogger/`](datalogger/) | The MCU datalogger, with a USB-C connector and two sensors on an island that breaks off. Its schematic, in seven stages | 3, Project: MCU Datalogger, Schematic |
+| [`ch04-simulation/`](ch04-simulation/) | Three circuits to simulate, and the blinker that the first one starts from | 4, Simulation: Checking a Circuit Before Copper |
+
+The datalogger folder also holds [`HOW_IT_WORKS.md`](datalogger/HOW_IT_WORKS.md), which explains the
+board block by block.
+
+## How to use them
+
+1. Install KiCad 10 from <https://www.kicad.org/download/>. The projects were saved with KiCad 10,
+   and older versions may not open them.
+2. Clone this repository, or download it as a ZIP with the green **Code** button.
+3. Copy the folder you want to the place where you keep your own projects.
+4. In KiCad's project manager choose **File, Open Project**, and open the `.kicad_pro` file in your
+   copy.
+
+For Chapter 2, the third step matters: the chapter turns the project into a Git repository of its
+own, and that shouldn't happen inside a clone of this one.
+
+### Stages
+
+Folders named `stages` hold numbered snapshots. Each snapshot is a complete KiCad project with its
+own libraries, so you can copy or open any of them on its own. The last one is the finished project.
+
+Some stages are unfinished on purpose, so ERC and DRC report problems in them:
+
+1. Stages 01 to 05 of the datalogger have sheets that aren't drawn yet. Stage 06 holds a mistake that
+   Chapter 3 finds and fixes. Stage 07 passes ERC.
+2. The datalogger's board is empty, because Chapter 6 draws it.
+3. Stages 03 and 04 of the LED matrix have connections that aren't routed yet.
+
+### Chapter 4: the simulations
+
+| Folder | What it holds |
+|---|---|
+| [`blinker-start/`](ch04-simulation/blinker-start/) | The blinker before any simulation settings. Start here |
+| [`blinker-sim/`](ch04-simulation/blinker-sim/) | The finished blinker simulation, with the 555 model in `ne555.lib` |
+| [`i2c-sim/`](ch04-simulation/i2c-sim/) | The datalogger's I2C data line, with its cable |
+| [`vdda-sim/`](ch04-simulation/vdda-sim/) | The filter on the datalogger's VDDA supply |
+
+`vdda-sim` doesn't run until you add one file. It needs Murata's model of the ferrite bead, and
+Murata's terms don't allow us to include it. The [README in that folder](ch04-simulation/vdda-sim/README.md)
+says where to download it and where to put it.
+
+## What is not here
+
+1. **Part datasheets.** They belong to their manufacturers, and you can download the current ones
+   from the manufacturers' websites.
+2. **Murata's ferrite bead model**, as explained above.
+3. **Backups and local settings** that KiCad writes for its own use.
+
+## If something does not match the book
+
+Your own result may look a little different from the one here, and that is normal. Differences in
+placement and routing are fine as long as ERC and DRC pass. If a project does not open, or something
+does not match the chapter, please open an issue on this repository.
+
+Corrections to the book, and the project files they affect, are listed on the book's errata page,
+<https://techexplorations.com/kicad/errata>.
+
+## Licence and credits
+
+The project files written for the book are released under the [MIT licence](LICENSE), with these
+exceptions:
+
+1. **The datalogger** is derived from Antmicro's
+   [Environment Sensor](https://github.com/antmicro/environment-sensor), copyright (c) 2022-2025
+   Antmicro, and is licensed under the Apache License, Version 2.0. Each stage holds a copy of that
+   licence and a README that says what changed.
+2. **Symbols, footprints and 3D models** that come from a part's manufacturer or from a parts service,
+   and the Arduino Nano 3D model derived from Arduino's open-source KiCad project, stay under their
+   own terms.
+
+## The rest of the series
+
+- Volume 1: <https://github.com/futureshocked/KLP-5e-Vol1-Projects>
+- Volume 2: <https://github.com/futureshocked/KLP-5e-Vol2-Projects>

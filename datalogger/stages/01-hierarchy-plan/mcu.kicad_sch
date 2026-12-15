@@ -1,0 +1,151 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f2731aa3-4204-49ba-8264-6f23e0b19ce1")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "NRST"
+		(shape bidirectional)
+		(at 86.36 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "104ef303-8802-43cf-a3b2-5fff61266c6b")
+	)
+	(hierarchical_label "JTDO"
+		(shape output)
+		(at 130.81 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "129fc751-1ede-436d-957a-1fe1aa9fd5b3")
+	)
+	(hierarchical_label "SWCLK-JTCK"
+		(shape input)
+		(at 106.68 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3751dee7-78ae-4348-befe-fe572c7d31ee")
+	)
+	(hierarchical_label "FTDI_USER_PB"
+		(shape input)
+		(at 106.68 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "53484114-1f31-412d-8258-5a3377680736")
+	)
+	(hierarchical_label "LPUART_1_STM_TX"
+		(shape output)
+		(at 130.81 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "568cc65d-c327-4eb2-b576-782cad7f1cec")
+	)
+	(hierarchical_label "I2C_1_SCL"
+		(shape bidirectional)
+		(at 86.36 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6bec9260-2e16-4372-9a1a-994fa4d2a9a4")
+	)
+	(hierarchical_label "SWDIO-JTMS"
+		(shape bidirectional)
+		(at 86.36 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad6c28fe-bed6-4962-95d3-38a66c82bb32")
+	)
+	(hierarchical_label "I2C_1_SDA"
+		(shape bidirectional)
+		(at 86.36 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ae2cb6b1-a772-408d-a848-10d345d2d68f")
+	)
+	(hierarchical_label "LPUART_1_STM_RX"
+		(shape input)
+		(at 106.68 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b0df8dac-de66-4620-b87d-a906d655871f")
+	)
+	(hierarchical_label "JTRST"
+		(shape input)
+		(at 106.68 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c73a702b-44e0-4278-88f2-ad023fac45ee")
+	)
+	(hierarchical_label "JTDI"
+		(shape input)
+		(at 106.68 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e200976d-e573-4615-864d-22ca80286c25")
+	)
+	(hierarchical_label "VBAT"
+		(shape passive)
+		(at 156.21 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e24f6d44-7504-4beb-b46b-e68f42571559")
+	)
+	(hierarchical_label "FRAM_WP"
+		(shape output)
+		(at 130.81 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f2916813-4624-47b1-8c09-b75b13bf8609")
+	)
+)

@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "573fe575-010d-433a-b2e3-750faea0026c")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "I2C_1_SDA"
+		(shape bidirectional)
+		(at 82.55 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0967c011-bf04-401a-a9d0-efe620287247")
+	)
+	(hierarchical_label "I2C_1_SCL"
+		(shape bidirectional)
+		(at 82.55 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4d8fecb0-dd0d-4ea4-a3ba-35be1545243c")
+	)
+)

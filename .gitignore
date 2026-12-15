@@ -1,0 +1,14 @@
+# KiCad auto-backups, local history and lock files
+*-backups/
+.history/
+*.lck
+fp-info-cache
+*.bak
+_autosave-*
+__pycache__/
+*.pyc
+*.kicad_prl
+_restore_backup_*/
+
+# Murata's SPICE model: download it yourself, see ch04-simulation/vdda-sim/README.md
+*.mod

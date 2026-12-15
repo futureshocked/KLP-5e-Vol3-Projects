@@ -1,0 +1,30 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e0378cf0-e298-453c-b734-9aa1f44e305d")
+	(paper "A4")
+	(lib_symbols)
+	(hierarchical_label "USB_D_P"
+		(shape bidirectional)
+		(at 92.71 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "03235ac0-4f81-4930-8c99-5c37e288f389")
+	)
+	(hierarchical_label "USB_D_N"
+		(shape bidirectional)
+		(at 92.71 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1d0d5faf-a2c6-408d-8d35-7c4f0db16d7c")
+	)
+)
