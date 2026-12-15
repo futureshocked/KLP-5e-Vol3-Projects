@@ -25,8 +25,10 @@ current capabilities before you order a board made from it.
    `KICAD_USER_TEMPLATE_DIR`.
 2. Copy the folder `NextPCB_four_layer_stackup` (the whole folder, with its `meta` folder inside)
    into that folder.
-3. Choose **File, New Project...**. The template appears in the list as **4-Layer Starter
-   (NextPCB)**. Select it, click **OK**, and choose a name and a place for the new project.
+3. Choose **File, New Project...**. Set the filter above the list to **User Templates**. The
+   template appears under its folder name, **NextPCB_four_layer_stackup**. Select it, and its page on
+   the right is headed **4-Layer Starter (NextPCB)**. Click **OK**, and choose a name and a place for
+   the new project.
 
 KiCad copies every file in the template folder into the new project and renames the KiCad files to
 match the project's name.
