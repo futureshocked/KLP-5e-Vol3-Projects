@@ -6,7 +6,7 @@ project for each chapter, plus the saved stages along the way, so you can open a
 compare it against your own, or pick up from the stage where you got stuck.
 
 Volume 3 is being published one chapter at a time, and this repository grows with it. It now covers
-Chapters 1 to 5.
+Chapters 1 to 6.
 
 Book page and table of contents: <https://techexplorations.com/kicad/book/>
 
@@ -16,12 +16,13 @@ Book page and table of contents: <https://techexplorations.com/kicad/book/>
 |---|---|---|
 | [`ch01-led-matrix-hierarchy/`](ch01-led-matrix-hierarchy/stages/) | Volume 2's 4×8×8 LED matrix board, changed from a flat schematic to one sheet used four times, in six stages | 1, Hierarchical and Multi-Sheet Schematics |
 | [`ch02-blinker-git/`](ch02-blinker-git/stages/) | Volume 1's 555 LED blinker, for practising commits, branches and a merge, in five stages | 2, Version Control with Git |
-| [`datalogger/`](datalogger/) | The MCU datalogger, with a USB-C connector and two sensors on an island that breaks off. Its schematic, in seven stages | 3, Project: MCU Datalogger, Schematic |
+| [`datalogger/`](datalogger/) | The MCU datalogger, with a USB-C connector and two sensors on an island that breaks off. Its schematic in stages 01 to 07, and its board, two-layer and four-layer, in stages 08 to 12 | 3, Project: MCU Datalogger, Schematic; 6, Project: MCU Datalogger, Layout Two Ways |
 | [`ch04-simulation/`](ch04-simulation/) | Three circuits to simulate, and the blinker that the first one starts from | 4, Simulation: Checking a Circuit Before Copper |
 | [`ch05-four-layer-template/`](ch05-four-layer-template/) | A KiCad project template for a four-layer board, with NextPCB's stackup and a Board Setup to start from | 5, Going Multi-Layer |
 
 The datalogger folder also holds [`HOW_IT_WORKS.md`](datalogger/HOW_IT_WORKS.md), which explains the
-board block by block.
+board block by block, and Chapter 6's route lists, [`ROUTES_TWO_LAYERS.md`](datalogger/ROUTES_TWO_LAYERS.md) and
+[`ROUTES_FOUR_LAYERS.md`](datalogger/ROUTES_FOUR_LAYERS.md), which give every track and via of the two boards.
 
 ## How to use them
 
@@ -47,7 +48,9 @@ Some stages are unfinished on purpose, so ERC and DRC report problems in them:
 
 1. Stages 01 to 05 of the datalogger have sheets that aren't drawn yet. Stage 06 holds a mistake that
    Chapter 3 finds and fixes. Stage 07 passes ERC.
-2. The datalogger's board is empty, because Chapter 6 draws it.
+2. The datalogger's stages 08, 08b and 09 have a board that isn't routed yet, so DRC reports unconnected
+   items. Stages 10 to 12 pass ERC and DRC, but they still hold a routing mistake that Chapter 7's
+   custom rules find.
 3. Stages 03 and 04 of the LED matrix have connections that aren't routed yet.
 
 ### Chapter 4: the simulations
