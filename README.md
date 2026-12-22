@@ -16,7 +16,7 @@ Book page and table of contents: <https://techexplorations.com/kicad/book/>
 |---|---|---|
 | [`ch01-led-matrix-hierarchy/`](ch01-led-matrix-hierarchy/stages/) | Volume 2's 4×8×8 LED matrix board, changed from a flat schematic to one sheet used four times, in six stages | 1, Hierarchical and Multi-Sheet Schematics |
 | [`ch02-blinker-git/`](ch02-blinker-git/stages/) | Volume 1's 555 LED blinker, for practising commits, branches and a merge, in five stages | 2, Version Control with Git |
-| [`datalogger/`](datalogger/) | The MCU datalogger, with a USB-C connector and two sensors on an island that breaks off. Its schematic in stages 01 to 07, and its board, two-layer and four-layer, in stages 08 to 12 | 3, Project: MCU Datalogger, Schematic; 6, Project: MCU Datalogger, Layout Two Ways |
+| [`datalogger/`](datalogger/) | The MCU datalogger, with a USB-C connector and two sensors on an island that breaks off. Its schematic in stages 01 to 07, its board, two-layer and four-layer, in stages 08 to 12, and its custom design rules in stage 13. `rules-library.kicad_dru` is a shorter copy of the rules to reuse on other boards | 3, Project: MCU Datalogger, Schematic; 6, Project: MCU Datalogger, Layout Two Ways; 7, Rules as Code: the Design Rule Language |
 | [`ch04-simulation/`](ch04-simulation/) | Three circuits to simulate, and the blinker that the first one starts from | 4, Simulation: Checking a Circuit Before Copper |
 | [`ch05-four-layer-template/`](ch05-four-layer-template/) | A KiCad project template for a four-layer board, with NextPCB's stackup and a Board Setup to start from | 5, Going Multi-Layer |
 
@@ -50,7 +50,7 @@ Some stages are unfinished on purpose, so ERC and DRC report problems in them:
    Chapter 3 finds and fixes. Stage 07 passes ERC.
 2. The datalogger's stages 08, 08b and 09 have a board that isn't routed yet, so DRC reports unconnected
    items. Stages 10 to 12 pass ERC and DRC, but they still hold a routing mistake that Chapter 7's
-   custom rules find.
+   custom rules find. In stage 13 those rules report it: DRC gives 2 errors, both on `FRAM_WP`.
 3. Stages 03 and 04 of the LED matrix have connections that aren't routed yet.
 
 ### Chapter 4: the simulations
