@@ -1,0 +1,64 @@
+(version 1)
+
+# KLP 5e Volume 3, Chapter 7: a rule library taken from the datalogger.
+#
+# These are the rule patterns from stage 13's datalogger.kicad_dru that
+# carry over to most boards. The rules that only make sense on the
+# datalogger (the sensor island, its bridges, the island sheet and the
+# In2 split) are left out; see stages/13-rules-as-code/ for the full file.
+#
+# To use it: close KiCad, copy this file into your project's folder, and
+# rename it to match the project (myboard.kicad_dru for myboard.kicad_pro).
+# KiCad ignores a rules file with any other name. Or import it with Board
+# Setup > Import Settings from Another Board..., "Custom rules" only; that
+# replaces the board's rules, it doesn't merge them.
+#
+# Every "Adapt:" line names something that belongs to the datalogger:
+# an area name, a net class, a footprint library, a pair or a number.
+# Change each one for your board, then make each rule fire once on a copy
+# of the board before you trust it (Chapter 7, "Make it fire once").
+
+# Copper to edge, more than the board-wide default where a board is cut
+# or snapped. Adapt: the rule area's name and the distance.
+(rule "Edge: cut or snapped edges"
+  (constraint edge_clearance (min 0.35mm))
+  (condition "A.intersectsArea('ISLAND')"))
+
+# Track widths by layer. Adapt: the widths and the net class's name.
+(rule "Outer layers: 0.15 mm minimum"
+  (layer outer)
+  (constraint track_width (min 0.15mm)))
+
+(rule "Inner layers: power tracks 0.4 mm"
+  (layer inner)
+  (condition "A.hasNetclass('Power')")
+  (constraint track_width (min 0.4mm)))
+
+# Fine-pitch fanout: a narrower width and clearance inside the courtyards
+# of fine-pitch parts. These must come after the width rules above,
+# because a later rule wins. Width and clearance are separate rules so the
+# clearance can leave zones out: a pour that touches the courtyard would
+# otherwise get the fanout's clearance everywhere.
+# Adapt: the footprint patterns and the 0.127 mm.
+(rule "Fine-pitch fanout: width"
+  (constraint track_width (min 0.127mm))
+  (condition "A.intersectsCourtyard('Package_DFN_QFN:*') || A.intersectsCourtyard('Package_QFP:LQFP-48*')"))
+
+(rule "Fine-pitch fanout: clearance"
+  (constraint clearance (min 0.127mm))
+  (condition "(A.intersectsCourtyard('Package_DFN_QFN:*') || A.intersectsCourtyard('Package_QFP:LQFP-48*')) && A.Type != 'Zone' && B.Type != 'Zone'"))
+
+# A differential pair: width, gap, and how far the two lines may run
+# apart. Adapt: the pair's name (without _P or _N) and the numbers.
+(rule "USB pair"
+  (condition "A.inDiffPair('/usb_power/USB_D')")
+  (constraint track_width (min 0.2mm) (opt 0.2mm))
+  (constraint diff_pair_gap (min 0.15mm) (opt 0.2mm))
+  (constraint diff_pair_uncoupled (max 5mm)))
+
+# No pour on one layer inside a rule area, such as under a battery's
+# contacts. Adapt: the layer and the area names.
+(rule "Keep pours out of an area"
+  (layer B.Cu)
+  (constraint disallow zone)
+  (condition "A.intersectsArea('BAT_KEEPOUT') || A.intersectsArea('BAT_KEEPOUT_1')"))
