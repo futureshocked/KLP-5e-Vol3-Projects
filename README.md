@@ -6,7 +6,7 @@ project for each chapter, plus the saved stages along the way, so you can open a
 compare it against your own, or pick up from the stage where you got stuck.
 
 Volume 3 is being published one chapter at a time, and this repository grows with it. It now covers
-Chapters 1 to 8.
+Chapters 1 to 8 and Appendix B.
 
 Book page and table of contents: <https://techexplorations.com/kicad/book/>
 
@@ -19,6 +19,7 @@ Book page and table of contents: <https://techexplorations.com/kicad/book/>
 | [`datalogger/`](datalogger/) | The MCU datalogger, with a USB-C connector and two sensors on an island that breaks off. Its schematic in stages 01 to 07, its board, two-layer and four-layer, in stages 08 to 12, its custom design rules in stage 13, and the finished Rev A in stage 14. `tools/` holds the scripts that check it and make its manufacturing files. `rules-library.kicad_dru` is a shorter copy of the rules to reuse on other boards | 3, Project: MCU Datalogger, Schematic; 6, Project: MCU Datalogger, Layout Two Ways; 7, Rules as Code: the Design Rule Language; 8, Automating KiCad: kicad-cli and Python on the Files |
 | [`ch04-simulation/`](ch04-simulation/) | Three circuits to simulate, and the blinker that the first one starts from | 4, Simulation: Checking a Circuit Before Copper |
 | [`ch05-four-layer-template/`](ch05-four-layer-template/) | A KiCad project template for a four-layer board, with NextPCB's stackup and a Board Setup to start from | 5, Going Multi-Layer |
+| [`appendix-b-git/`](appendix-b-git/) | [`git-cheat-sheet.pdf`](appendix-b-git/git-cheat-sheet.pdf), two A4 pages to print: the Git commands that are most useful in a KiCad project, and the main Git terms | Appendix B, Git Beyond the Basics |
 
 The datalogger folder also holds [`HOW_IT_WORKS.md`](datalogger/HOW_IT_WORKS.md), which explains the
 board block by block, and Chapter 6's route lists, [`ROUTES_TWO_LAYERS.md`](datalogger/ROUTES_TWO_LAYERS.md) and
