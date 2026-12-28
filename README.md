@@ -16,15 +16,15 @@ Book page and table of contents: <https://techexplorations.com/kicad/book/>
 |---|---|---|
 | [`ch01-led-matrix-hierarchy/`](ch01-led-matrix-hierarchy/stages/) | Volume 2's 4×8×8 LED matrix board, changed from a flat schematic to one sheet used four times, in six stages | 1, Hierarchical and Multi-Sheet Schematics |
 | [`ch02-blinker-git/`](ch02-blinker-git/stages/) | Volume 1's 555 LED blinker, for practising commits, branches and a merge, in five stages | 2, Version Control with Git |
-| [`datalogger/`](datalogger/) | The MCU datalogger, with a USB-C connector and two sensors on an island that breaks off. Its schematic in stages 01 to 07, its board, two-layer and four-layer, in stages 08 to 12, its custom design rules in stage 13, and the finished Rev A in stage 14. `tools/` holds the scripts that check it and make its manufacturing files. `rules-library.kicad_dru` is a shorter copy of the rules to reuse on other boards | 3, Project: MCU Datalogger, Schematic; 6, Project: MCU Datalogger, Layout Two Ways; 7, Rules as Code: the Design Rule Language; 8, Automating KiCad: kicad-cli and Python on the Files |
+| [`datalogger/`](datalogger/) | The MCU datalogger, with a USB-C connector and two sensors on an island that breaks off. Its schematic in stages 01 to 07, its board, two-layer and four-layer, in stages 08 to 12, its custom design rules in stage 13, the finished Rev A in stage 14, and Rev B, which adds a radio module, in stages 15 to 19. `tools/` holds the scripts that check it and make its manufacturing files. `rules-library.kicad_dru` is a shorter copy of the rules to reuse on other boards | 3, Project: MCU Datalogger, Schematic; 6, Project: MCU Datalogger, Layout Two Ways; 7, Rules as Code: the Design Rule Language; 8, Automating KiCad: kicad-cli and Python on the Files; 10, Project: MCU Datalogger Rev B, Adding a Radio |
 | [`ch04-simulation/`](ch04-simulation/) | Three circuits to simulate, and the blinker that the first one starts from | 4, Simulation: Checking a Circuit Before Copper |
 | [`ch05-four-layer-template/`](ch05-four-layer-template/) | A KiCad project template for a four-layer board, with NextPCB's stackup and a Board Setup to start from | 5, Going Multi-Layer |
 | [`appendix-b-git/`](appendix-b-git/) | [`git-cheat-sheet.pdf`](appendix-b-git/git-cheat-sheet.pdf), two A4 pages to print: the Git commands that are most useful in a KiCad project, and the main Git terms | Appendix B, Git Beyond the Basics |
 
 The datalogger folder also holds [`HOW_IT_WORKS.md`](datalogger/HOW_IT_WORKS.md), which explains the
 board block by block, and Chapter 6's route lists, [`ROUTES_TWO_LAYERS.md`](datalogger/ROUTES_TWO_LAYERS.md) and
-[`ROUTES_FOUR_LAYERS.md`](datalogger/ROUTES_FOUR_LAYERS.md), which give every track and via of the two boards. The Python scripts of Chapter 8 are in
-[`tools/`](datalogger/tools/), with a [README](datalogger/tools/README.md) that says what each one does and how to run it.
+[`ROUTES_FOUR_LAYERS.md`](datalogger/ROUTES_FOUR_LAYERS.md), which give every track and via of the two boards. The Python scripts of Chapters 8 and 10 are in
+[`tools/`](datalogger/tools/), with a [README](datalogger/tools/README.md) that explains what each one does and how to run it.
 
 ## How to use them
 
@@ -54,7 +54,11 @@ Some stages are unfinished on purpose, so ERC and DRC report problems in them:
    items. Stages 10 to 12 pass ERC and DRC, but they still hold a routing mistake that Chapter 7's
    custom rules find. In stage 13 those rules report it: DRC gives 2 errors, both on `FRAM_WP`.
    Stage 14 fixes the mistake, and passes ERC, DRC and the scripts in `tools/`.
-3. Stages 03 and 04 of the LED matrix have connections that aren't routed yet.
+3. The datalogger's stages 15 to 19 are Rev B. In stage 15 only the schematic is changed, so the board
+   doesn't match it yet. In stage 16 the new parts aren't routed. Stages 17 and 18 pass ERC and DRC,
+   but the radio's TX and RX are swapped in stages 16 to 18, and `check_nets.py` reports it. Stage 19
+   fixes the mistake, and passes ERC, DRC and the scripts in `tools/`.
+4. Stages 03 and 04 of the LED matrix have connections that aren't routed yet.
 
 ### Chapter 4: the simulations
 
