@@ -1,0 +1,90 @@
+(version 1)
+
+# KLP 5e Volume 3, datalogger Rev A: the nine rules of Chapter 7.
+# Numbers follow the project brief, section 7. Rule areas used:
+# ISLAND, BRIDGE_TOP, BRIDGE_RIGHT, BAT_KEEPOUT, BAT_KEEPOUT_1.
+
+# 1. No copper pour on the sensor island, on any layer.
+(rule "1 Island: no pour"
+  (constraint disallow zone)
+  (condition "A.intersectsArea('ISLAND')"))
+
+# 2. The bridges. Only the four nets that J3 reconnects may cross the
+#    top bridge; nothing crosses the right one; no vias or pours on either.
+(rule "2a Top bridge: four nets only"
+  (constraint disallow track)
+  (condition "A.intersectsArea('BRIDGE_TOP') && A.NetName != 'GND' && A.NetName != '+3V3' && A.NetName != '/i2c_expansion/I2C_1_SDA' && A.NetName != '/i2c_expansion/I2C_1_SCL'"))
+
+(rule "2b Right bridge: empty"
+  (constraint disallow track)
+  (condition "A.intersectsArea('BRIDGE_RIGHT')"))
+
+(rule "2c Bridges: no vias or pours"
+  (constraint disallow via zone)
+  (condition "A.intersectsArea('BRIDGE_TOP') || A.intersectsArea('BRIDGE_RIGHT')"))
+
+# 3. Copper to edge: 0.3 mm board-wide is the Constraints default.
+#    More at the island's slot and bridges, which are routed and snapped.
+(rule "3 Edge: island slot and bridges"
+  (constraint edge_clearance (min 0.35mm))
+  (condition "A.intersectsArea('ISLAND') || A.intersectsArea('BRIDGE_TOP') || A.intersectsArea('BRIDGE_RIGHT')"))
+
+# 4. Island footprints, scoped by sheet: silkscreen away from the cut
+#    lines, and a courtyard gap for rework.
+(rule "4a Island: silkscreen to edge"
+  (constraint silk_clearance (min 0.3mm))
+  (condition "A.memberOfSheet('/sensor_island/') && B.Layer == 'Edge.Cuts'"))
+
+(rule "4b Island: courtyard gap"
+  (constraint courtyard_clearance (min 0.1mm))
+  (condition "A.memberOfSheet('/sensor_island/')"))
+
+# 5. Track widths by layer.
+(rule "5a Outer layers: 0.15 mm minimum"
+  (layer outer)
+  (constraint track_width (min 0.15mm)))
+
+(rule "5b Inner layers: power tracks 0.4 mm"
+  (layer inner)
+  (condition "A.hasNetclass('Power')")
+  (constraint track_width (min 0.4mm)))
+
+# 6. The In2 split: +3V3 and VBUS pours kept 0.3 mm apart.
+#    The zone filler applies this; DRC does not report zone-to-zone gaps.
+(rule "6 In2 split"
+  (layer In2.Cu)
+  (constraint clearance (min 0.3mm))
+  (condition "A.Type == 'Zone' && B.Type == 'Zone'"))
+
+# 7. Fine-pitch fanout: 0.127 mm width and clearance inside the courtyards
+#    of the QFN-32 (U1) and the LQFP-48 (U3). Later rules win, so these
+#    come after rule 5. Two rules, not one: the GND pour's fill touches both
+#    courtyards, so the clearance half must leave zones out, and a width
+#    check has no B object, so the zone test can't go in the width half.
+(rule "7a Fine-pitch fanout: width"
+  (constraint track_width (min 0.127mm))
+  (condition "A.intersectsCourtyard('Package_DFN_QFN:*') || A.intersectsCourtyard('Package_QFP:LQFP-48*')"))
+
+(rule "7b Fine-pitch fanout: clearance"
+  (constraint clearance (min 0.127mm))
+  (condition "(A.intersectsCourtyard('Package_DFN_QFN:*') || A.intersectsCourtyard('Package_QFP:LQFP-48*')) && A.Type != 'Zone' && B.Type != 'Zone'"))
+
+# 8. The USB pair: the USB class's 0.2 mm width and gap, and a limit on
+#    the length the two lines run apart.
+(rule "8 USB pair"
+  (condition "A.inDiffPair('/usb_power/USB_D')")
+  (constraint track_width (min 0.2mm) (opt 0.2mm))
+  (constraint diff_pair_gap (min 0.15mm) (opt 0.2mm))
+  (constraint diff_pair_uncoupled (max 5mm)))
+
+# 9. No copper on B.Cu under the coin cell's contacts.
+(rule "9 Battery contacts"
+  (layer B.Cu)
+  (constraint disallow zone)
+  (condition "A.intersectsArea('BAT_KEEPOUT') || A.intersectsArea('BAT_KEEPOUT_1')"))
+
+# 10. The radio's antenna: no copper on any layer. Nothing is there today,
+#     because the antenna extends past the edge. This keeps it like that.
+(rule "10 Antenna keep-out"
+  (constraint disallow track via zone)
+  (condition "A.intersectsArea('ANTENNA')"))

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the datalogger's I2C bus and serial link against the pin tables in the datasheets.
+"""Check the datalogger's I2C bus and serial links against the pin tables in the datasheets.
 
 Usage: check_nets.py PROJECT_FOLDER
 Works on a temporary copy. Your project is only read.
@@ -23,6 +23,11 @@ GROUPS = {
     "I2C clock": ["U3.45", "U4.6", "U5.2", "U6.4", "J2.4", "J3.4"],
     "serial, bridge to MCU": ["U1.30", "U3.11"],   # TXD to LPUART1_RX
     "serial, MCU to bridge": ["U3.10", "U1.2"],    # LPUART1_TX to RXD
+}
+# Rev B adds the radio module, U7.
+RADIO = {
+    "radio, MCU to module": ["U3.22", "U7.30"],    # USART3_TX to RXD0
+    "radio, module to MCU": ["U7.31", "U3.25"],    # TXD0 to USART3_RX
 }
 SERIES_LIMIT = 1000      # ohms: a fitted resistor up to this value counts as a connection
 
@@ -73,9 +78,14 @@ def main(folder):
             if fitted and value is not None and value <= SERIES_LIMIT:
                 joined[end(net_of[ref + ".1"])] = end(net_of[ref + ".2"])
 
+    groups = dict(GROUPS)
+    title = netlist.one("design").one("sheet").one("title_block")
+    if title.value("rev") == "B" or any(pin.startswith("U7.") for pin in net_of):
+        groups.update(RADIO)     # a Rev B without its radio is "NOT CHECKED", not a pass
+
     faults = 0
     used = {}
-    for group, pins in GROUPS.items():
+    for group, pins in groups.items():
         missing = [p for p in pins if p not in net_of]
         if missing:
             print(f"NOT CHECKED: {', '.join(missing)} not in the netlist")

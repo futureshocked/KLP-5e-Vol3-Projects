@@ -1,11 +1,12 @@
 # Scripts for the MCU datalogger
 
 These scripts go with Volume 3, Chapter 8, Automating KiCad: kicad-cli and Python on the Files, of
-*KiCad Like a Pro*, 5th edition. The chapter explains how they work and how to test them.
+*KiCad Like a Pro*, 5th edition. The chapter explains how they work and how to test them. Chapter 10
+uses them again on Rev B, the datalogger with a radio.
 
 | Script | What it does | Writes to your project? |
 |---|---|---|
-| `check_nets.py` | Checks the I2C bus and the serial link against the pins in the datasheets | No |
+| `check_nets.py` | Checks the I2C bus and the serial links against the pins in the datasheets | No |
 | `check_drc.py` | Runs the DRC and reads its report: violations, exclusions, and whether the rules file loaded | No |
 | `check_island.py` | Finds nets that split when the sensor island is snapped off | No |
 | `mark_copper_only.py` | Leaves test points and mounting holes out of the BOM and the position files | Only with `--write` |
@@ -48,6 +49,11 @@ be made.
 `stages/13-rules-as-code/`, where Chapter 8 starts, fails `check_drc.py` and `check_island.py` on
 purpose, because `FRAM_WP` crosses the bridge to the island. `stages/14-rev-a-final/`, where the
 chapter ends, passes all three checks.
+
+The scripts check both revisions. On Rev B, `check_nets.py` also checks the radio's serial link, and
+`check_drc.py` also expects the two exclusions of the radio module, U7. Stages 16, 17 and 18 fail
+`check_nets.py` on purpose, because the radio's TX and RX are swapped. `stages/19-rev-b-final/`, where
+Chapter 10 ends, passes all three checks.
 
 The scripts are written for this board. To use them on another one, change the pins, the exclusions,
 the rule and the area names that they hold, and test them again as the chapter describes.

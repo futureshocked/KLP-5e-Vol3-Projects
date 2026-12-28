@@ -17,6 +17,8 @@ from pathlib import Path
 REVIEWED = Counter(
     ("hole_clearance", f"Pad {pad} [GND] of J1", "NPTH pad of J1")
     for pad in ("A1", "A12", "B1", "B12"))
+# Rev B's radio module, U7: two lines of its outline cross the board's edge.
+REVIEWED_RADIO = Counter({("silk_edge_clearance", "Segment", "Segment of U7"): 2})
 
 # A track that breaks rule 2a. If the DRC doesn't report it, the rules file
 # didn't load.
@@ -88,9 +90,11 @@ def main(folder):
     faults = show("violations", live)
     faults += show("unconnected items", report["unconnected_items"])
     faults += show("differences from the schematic", report["schematic_parity"])
+    board = next(Path(folder).glob("*.kicad_pcb")).read_text(encoding="utf-8")
+    reviewed = REVIEWED + REVIEWED_RADIO if '(property "Reference" "U7"' in board else REVIEWED
     found = Counter(key(v) for v in excluded)
-    new, lost = found - REVIEWED, REVIEWED - found
-    print(f"{'FAIL' if new or lost else 'OK'} exclusions: {len(excluded)}, {sum(REVIEWED.values())} reviewed")
+    new, lost = found - reviewed, reviewed - found
+    print(f"{'FAIL' if new or lost else 'OK'} exclusions: {len(excluded)}, {sum(reviewed.values())} reviewed")
     for label, items in (("not reviewed", new), ("reviewed, but gone", lost)):
         for k in items:
             print(f"     {label}: {k[0]}, {', '.join(k[1:])}")
